@@ -1,0 +1,17 @@
+{
+ "name": "wsl4_psd",
+ "group": "P4_WSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the weak-label-only reference",
+ "metric": "val point mIoU (4 classes)",
+ "value": 0.5447,
+ "chance": 0.5047,
+ "first10_loss": 0.56169,
+ "last10_loss": 0.05728,
+ "gpu_h": 0.717,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 05:50",
+ "notes": "PSD (Zhang et al. 2021): original and perturbed branch, prediction consistency (Jensen-Shannon) + feature affinity of each point to its neighbours. Workshop: affinity over 16 sampled neighbours of 1024 points; class IoU [0.968, 0.585, 0.322, 0.304], reference [0.964, 0.573, 0.269, 0.213]; 8000 steps, batch 8, 35147 labelled points; peak VRAM 6.4 GiB; seed 777"
+}
